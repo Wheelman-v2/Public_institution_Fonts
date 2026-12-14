@@ -1823,3 +1823,9 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Gochang_Pansori'; /* 고창판소리체 */
+    src: url('https://cdn.jsdelivr.net/gh/Wheelman-v2/Public_institution_Fonts@main/Gochang-gun/Gochang_Pansori.woff2') format('woff2');
+    font-display: swap;
+}
+
